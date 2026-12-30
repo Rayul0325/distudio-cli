@@ -1,0 +1,31 @@
+{
+  "name": "distudio-cli",
+  "version": "0.1.0",
+  "description": "Zero-dependency Discord server management CLI, MCP server, and self-hosted bot tool (Open-Core from DIStudio).",
+  "type": "module",
+  "license": "Apache-2.0",
+  "bin": {
+    "distudio": "./program/distudio.mjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "help": "node program/distudio.mjs help",
+    "test": "node scripts/core/alone.mjs"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "cli",
+    "mcp",
+    "self-hosted",
+    "server-management",
+    "distudio"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rayul0325/distudio-cli.git"
+  },
+  "homepage": "https://distudio.xyz"
+}

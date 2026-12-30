@@ -1,0 +1,8 @@
+{
+  "name": "distudio-core",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "DIStudio's rules by themselves: no Discord, no database, no clock, no screen. Those are handed in (ports.d.ts).",
+  "exports": { "./*": "./*" }
+}
